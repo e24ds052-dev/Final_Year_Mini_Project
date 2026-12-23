@@ -1,0 +1,38 @@
+# Python cache
+_pycache_/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+*.tmp
+
+# Large model files (review before committing)
+# Uncomment if you do not want model files in GitHub
+# *.pkl
+# *.joblib
+
+# Dataset files (review before committing)
+# Uncomment if you do not want datasets in GitHub
+# data/raw/
