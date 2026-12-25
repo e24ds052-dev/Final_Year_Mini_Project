@@ -1,0 +1,9 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# CatBoost generated files
+**/catboost_info/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
